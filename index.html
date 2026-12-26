@@ -1,0 +1,98 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Koda Café Bistrô Joinville</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css"><style>
+:root{--v:#2b0f14;--t:#9a3f36;--b:#f5f0e6;--g:#5f7a57;--gl:#b9cdb0}
+*{box-sizing:border-box;margin:0}html,body{overflow-x:clip}html{scroll-behavior:smooth}
+body{font:400 17px/1.55 'Work Sans',sans-serif;background:var(--b);color:var(--v);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'DM Serif Text',serif;font-weight:400;line-height:1.02}
+.w{padding:0 22px;max-width:1180px;margin:0 auto}
+.bt{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;background:var(--t);color:#fff;text-decoration:none;font-weight:600;font-size:16px;border-radius:2px}
+.bt.cl{background:var(--b);color:var(--v)}
+nav{position:absolute;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:16px 22px;color:#fff}
+nav b{font-family:'DM Serif Text',serif;font-weight:400;font-size:26px;letter-spacing:.14em}
+nav .bt{min-height:40px;padding:0 16px;font-size:14px}
+.top{background:var(--v);color:var(--b);position:relative}
+.top .ph{position:relative;aspect-ratio:1/1.05;overflow:hidden}.top .ph img{width:100%;height:100%;object-fit:cover}
+.top .ph:after{content:"";position:absolute;inset:auto 0 0 0;height:30%;background:linear-gradient(transparent,var(--v))}
+.top .tx{padding:8px 22px 56px}
+.top h1{font-size:clamp(46px,13vw,104px);margin-bottom:18px}.top h1 i{color:#e59a8f}
+.top p{max-width:30em;margin-bottom:26px;color:#e6d8d0}
+.faixa{background:var(--t);color:#fff;padding:22px;text-align:center;font-family:'DM Serif Text',serif;font-size:23px}
+.faixa span{font-family:'Work Sans';font-size:15px;opacity:.9;display:block;margin-top:2px}
+section{padding:72px 0}
+.rot{font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--t);margin-bottom:14px}
+h2{font-size:clamp(36px,9vw,64px);margin-bottom:30px}
+.vit .grid{display:grid;gap:44px}
+.item .pic{width:100%;overflow:hidden;background:#ddd}.item .pic img{width:100%;height:100%;object-fit:cover}
+.it-t{padding-top:16px}.it-t .n{font-size:13px;color:var(--t);font-weight:600;letter-spacing:.1em}
+.it-t h3{font-size:30px;margin:4px 0 8px}.it-t p{margin-bottom:16px;max-width:30em}
+.casa{background:var(--g);color:#fff}.casa .rot{color:var(--v)}
+.casa .fts{display:grid;gap:18px;margin-top:8px}.casa .pic{aspect-ratio:3/4}.casa .pic img{width:100%;height:100%;object-fit:cover}
+.casa p.l{max-width:32em;font-size:19px}
+.frase{background:var(--v);color:var(--b);text-align:left}.frase p{font-family:'DM Serif Text',serif;font-size:clamp(32px,8vw,60px);line-height:1.1;max-width:18em}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px}.gal .pic{aspect-ratio:1/1.1;overflow:hidden}.gal img{width:100%;height:100%;object-fit:cover}.gal .wide{grid-column:1/-1}.gal .wide .pic{aspect-ratio:4/3}
+.dep{background:#ebe3d3}.dep figure{background:var(--b);padding:26px 22px;margin-bottom:16px;border-left:5px solid var(--t)}
+.st{color:var(--t);letter-spacing:.2em;margin-bottom:10px}blockquote{font-size:18px;margin-bottom:12px}figcaption{font-weight:600;font-size:15px}
+.ped{background:var(--v);color:var(--b)}.ped .rot{color:#e59a8f}
+.ped fieldset{border:0;padding:0;display:grid;gap:10px;margin:0 0 20px}.ped legend{font-size:19px;margin-bottom:12px}
+.ped label:has(input[type=checkbox]){display:flex;align-items:center;padding:0 18px;border:1.5px solid #6b3a40;color:var(--b)}
+.ped label:has(input[type=checkbox]:checked){background:var(--b);color:var(--v);border-color:var(--b)}
+.ped label:has(:focus-visible){outline:3px solid #e59a8f;outline-offset:2px}
+.ped input[type=text]{background:#3d1a20;border:1.5px solid #6b3a40;color:var(--b);padding:0 14px;margin:8px 0 18px;font-family:inherit}
+.ped [data-msg]{background:#3d1a20;padding:16px;margin-bottom:20px;color:#e6d8d0;font-size:16px}
+.ped .bt{width:100%}
+details{border-bottom:1px solid #cfc4ae}summary{font-weight:600;padding:8px 0}details p{padding:0 0 18px;max-width:34em}
+.hor{background:var(--g);color:#fff}.hor .rot{color:var(--v)}.hor ul{list-style:none;padding:0;margin:0 0 24px;max-width:26em}.hor li{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.3)}
+.hor address{font-style:normal;margin-bottom:24px;font-size:19px}
+footer{background:var(--v);color:#bfa9a3;padding:30px 22px 110px;font-size:14px;text-align:center}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:9;transform:translateY(170%);transition:transform .3s}.fixo.on{transform:none}.fixo .bt{width:100%}
+@media(min-width:900px){.top{display:grid;grid-template-columns:1.1fr 1fr;min-height:100vh;align-items:center}.top .ph{order:2;height:100vh;aspect-ratio:auto}.top .ph:after{inset:0 auto 0 0;width:30%;height:auto;background:linear-gradient(90deg,var(--v),transparent)}.top .tx{order:1;padding:120px 56px 56px 64px}
+.vit .grid{grid-template-columns:1fr 1fr;gap:56px 40px}.casa .fts{grid-template-columns:1fr 1fr}.gal{grid-template-columns:repeat(4,1fr)}.gal .wide{grid-column:span 2}.dep .dg{display:grid;grid-template-columns:1fr 1fr;gap:16px}.dep figure{margin:0}.fixo{display:none}}
+</style></head><body>
+<header class="top"><nav><b>KODA</b><a data-btn data-botao-topo class="bt" href="https://wa.me/5547999670705?text=Oi%2C%20Koda%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir</a></nav>
+<div class="ph"><img src="img/prato.jpg" alt="Prato da casa servido na tigela" width="1200" height="1200"></div>
+<div class="tx"><div class="rot" data-abre="0" style="color:#e59a8f">Café e bistrô · Joinville</div><h1 data-abre="1">Café, doces e <i>prato da casa</i></h1><p data-abre="2">Da torta da vitrine ao latte art. Escolha o que vai hoje e peça direto no WhatsApp da Koda.</p>
+<div data-cta-topo data-abre="3"><a data-btn class="bt" href="https://wa.me/5547999670705?text=Oi%2C%20Koda%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div></div></header>
+<div class="faixa">4,7 no Google<span>455 avaliações de quem já passou por aqui</span></div>
+<section class="vit" id="vitrine"><div class="w"><div class="rot">A vitrine e a cozinha</div><h2>Seis jeitos de começar</h2><div class="grid"><article class="item" data-entra="foto"><div class="pic" style="aspect-ratio:4 / 5"><img src="img/prato.jpg" alt="Prato da casa" width="1200" height="900" loading="lazy"></div>
+<div class="it-t"><span class="n">01</span><h3>Prato da casa</h3><p>Tomates, torrada e mais, servidos numa tigela escura.</p><a data-btn class="bt" href="https://wa.me/5547999670705?text=Oi%2C%20Koda%21%20Vim%20pelo%20site%20e%20quero%20Prato%20da%20casa.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="item" data-entra="foto"><div class="pic" style="aspect-ratio:4 / 3"><img src="img/latte.jpg" alt="Latte art" width="1200" height="900" loading="lazy"></div>
+<div class="it-t"><span class="n">02</span><h3>Latte art</h3><p>Cafés com desenho na espuma, servidos em xícaras de cerâmica.</p><a data-btn class="bt" href="https://wa.me/5547999670705?text=Oi%2C%20Koda%21%20Vim%20pelo%20site%20e%20quero%20Latte%20art.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="item" data-entra="foto"><div class="pic" style="aspect-ratio:4 / 5"><img src="img/torta-amora.jpg" alt="Torta com amora" width="1200" height="900" loading="lazy"></div>
+<div class="it-t"><span class="n">03</span><h3>Torta com amora</h3><p>Fatia com amora e cobertura escura, para acompanhar o café.</p><a data-btn class="bt" href="https://wa.me/5547999670705?text=Oi%2C%20Koda%21%20Vim%20pelo%20site%20e%20quero%20Torta%20com%20amora.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="item" data-entra="foto"><div class="pic" style="aspect-ratio:5 / 4"><img src="img/fatia.jpg" alt="Fatia da vitrine" width="1200" height="900" loading="lazy"></div>
+<div class="it-t"><span class="n">04</span><h3>Fatia da vitrine</h3><p>Fatia cremosa de torta, da vitrine.</p><a data-btn class="bt" href="https://wa.me/5547999670705?text=Oi%2C%20Koda%21%20Vim%20pelo%20site%20e%20quero%20Fatia%20da%20vitrine.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="item" data-entra="foto"><div class="pic" style="aspect-ratio:5 / 4"><img src="img/frutas.jpg" alt="Tortinhas de frutas vermelhas" width="1200" height="900" loading="lazy"></div>
+<div class="it-t"><span class="n">05</span><h3>Tortinhas de frutas vermelhas</h3><p>Individuais com frutas vermelhas por cima, na vitrine.</p><a data-btn class="bt" href="https://wa.me/5547999670705?text=Oi%2C%20Koda%21%20Vim%20pelo%20site%20e%20quero%20Tortinhas%20de%20frutas%20vermelhas.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="item" data-entra="foto"><div class="pic" style="aspect-ratio:5 / 4"><img src="img/chocolate.jpg" alt="Torta de chocolate" width="1200" height="900" loading="lazy"></div>
+<div class="it-t"><span class="n">06</span><h3>Torta de chocolate</h3><p>Torta redonda de chocolate, entre as opções da vitrine.</p><a data-btn class="bt" href="https://wa.me/5547999670705?text=Oi%2C%20Koda%21%20Vim%20pelo%20site%20e%20quero%20Torta%20de%20chocolate.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article></div></div></section>
+<section class="casa"><div class="w"><div class="rot">A casa</div><h2>Uma casa branca na Otto Boehm</h2><p class="l">Venezianas verdes, telhado vinho e mesas do lado de fora. É a casa da R. Otto Boehm, 1146, no bairro Glória.</p>
+<div class="fts"><div data-entra="foto"><div class="pic"><img src="img/casa-b.jpg" alt="Fachada da Koda" width="1200" height="1600" loading="lazy"></div></div><div data-entra="foto"><div class="pic"><img src="img/casa-a.jpg" alt="Entrada da Koda" width="1200" height="1600" loading="lazy"></div></div></div></div></section>
+<section class="frase"><div class="w"><p data-palavras>Café bem servido, vitrine cheia de doce e uma casa para ficar.</p></div></section>
+<section><div class="w"><div class="rot">Galeria</div><h2>Um pouco da mesa</h2><div class="gal">
+<div class="wide"><div class="pic"><img src="img/latte.jpg" alt="Cafés com desenho na espuma" width="1200" height="900" loading="lazy"></div></div>
+<div><div class="pic"><img src="img/cafe.jpg" alt="Xícara de café na mesa" width="840" height="700" loading="lazy"></div></div>
+<div><div class="pic"><img src="img/latte2.jpg" alt="Latte art de perto" width="620" height="550" loading="lazy"></div></div>
+<div><div class="pic"><img src="img/prato2.jpg" alt="Tomates e torrada no prato" width="850" height="600" loading="lazy"></div></div>
+<div><div class="pic"><img src="img/torta-amora.jpg" alt="Torta com amora" width="700" height="750" loading="lazy"></div></div></div></div></section>
+<section class="dep"><div class="w"><div class="rot">Quem deu 5 estrelas</div><h2>O que dizem no Google</h2><div class="dg"><figure data-entra="sobe"><div class="st">★★★★★</div><blockquote>Local maravilhoso, super aconchegante e atendimento nota 10.<br>Ótimas opções de cafés, doces e salgados.<br>Pedimos o café pelo método prensa francesa e um cheesecake de pistache, ambos divinos.</blockquote><figcaption>Ana C. · no Google</figcaption></figure><figure data-entra="sobe"><div class="st">★★★★★</div><blockquote>Se tem um café que eu gosto de ir aqui em Jlle , esse café é o koda ! Amo o ambiente o atendimento ! Os lanches , tudo e delicioso !!! Já fui algumas vezes e voltarei com certeza !!!</blockquote><figcaption>Gisele S. · no Google</figcaption></figure><figure data-entra="sobe"><div class="st">★★★★★</div><blockquote>Muito aconchegante, fomos muito bem recebidos e a comida estava maravilhosa. O toast de linguiça blumenau em particular foi um show de sabores.</blockquote><figcaption>Giulia V. · no Google</figcaption></figure><figure data-entra="sobe"><div class="st">★★★★★</div><blockquote>Primeira vez que vim aqui, e me surpreendi. O nhoque ao molho funghi com tiras de mignon é perfeito! A textura da massa, e o equilíbrio do molho, é sem igual! O atendimento aqui é além do esperado, muita cautela e atenção.</blockquote><figcaption>Daniel A. · no Google</figcaption></figure></div></div></section>
+<section class="ped" id="pedido"><div class="w"><div class="rot">Monte o pedido</div><h2>O que vai hoje?</h2>
+<form data-pedido="5547999670705" data-oi="Oi, Koda! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="Qual o valor e como retiro?"><fieldset><legend>Marque o que quer</legend><label><input type="checkbox" value="Prato da casa" checked>Prato da casa</label><label><input type="checkbox" value="Latte art">Latte art</label><label><input type="checkbox" value="Torta com amora">Torta com amora</label><label><input type="checkbox" value="Fatia da vitrine">Fatia da vitrine</label><label><input type="checkbox" value="Tortinhas de frutas vermelhas">Tortinhas de frutas vermelhas</label><label><input type="checkbox" value="Torta de chocolate">Torta de chocolate</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Koda! Vim pelo site e quero fazer um pedido.</p><a data-btn data-envia class="bt" href="https://wa.me/5547999670705" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section><div class="w"><div class="rot">Dúvidas</div><h2>Antes de pedir</h2>
+<details><summary>Como faço o pedido?</summary><p>Marque o que quer no "Monte o pedido" e toque em enviar: a mensagem sai pronta no WhatsApp da Koda.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, pelo WhatsApp.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Que horas abre?</summary><p>De terça a sábado, das 9h às 19h. Domingo, das 14h às 19h. Segunda a casa fecha.</p></details>
+<details><summary>Dá para ir até aí?</summary><p>Dá. Fica na R. Otto Boehm, 1146, bairro Glória, em Joinville.</p></details></div></section>
+<section class="hor"><div class="w"><div class="rot">Horário e endereço</div><h2>Venha tomar um café</h2><ul><li><span>Segunda</span><span>Fechado</span></li><li><span>Terça a sábado</span><span>09:00 – 19:00</span></li><li><span>Domingo</span><span>14:00 – 19:00</span></li></ul>
+<address>R. Otto Boehm, 1146 · Glória<br>Joinville · SC · 89216-284</address><a data-btn class="bt cl" href="https://wa.me/5547999670705?text=Oi%2C%20Koda%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Chamar no WhatsApp</a></div></section>
+<footer>Koda Café Bistrô · Joinville</footer>
+<div class="fixo" id="fx"><a data-btn class="bt" href="https://wa.me/5547999670705?text=Oi%2C%20Koda%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+<script>addEventListener('scroll',function(){document.getElementById('fx').classList.toggle('on',scrollY>700)},{passive:true})</script>
+<script src="kit.js" defer></script><!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
